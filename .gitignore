@@ -1,0 +1,11 @@
+# Generated files
+reports/
+*.log
+
+# Secrets
+.env
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
